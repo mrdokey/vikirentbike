@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Ayu Iras Rental - Sewa Motor & Mobil Bali Terbaik</title>
+    <title>Viki Rent Bike Rental - Sewa Motor & Mobil Bali Terbaik</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
     <style>
@@ -27,7 +27,7 @@
             <!-- Logo Bisnis Dinamis -->
             <img id="webLogo" src="https://docs.google.com/uc?export=view&id=13YX47CjL9ztVimpu9673onHUlQIDLwfB" alt="Logo" class="w-20 h-20 object-contain mx-auto rounded-3xl shadow-lg bg-white p-1">
             <div>
-                <h1 id="webTitle" class="text-2xl font-black uppercase tracking-tight leading-none">Ayu Iras Rental</h1>
+                <h1 id="webTitle" class="text-2xl font-black uppercase tracking-tight leading-none">Viki Rent Bike Rental</h1>
                 <p id="webSlogan" data-i18n="slogan" class="text-xs text-blue-200 font-bold uppercase tracking-widest mt-1.5">Sewa Motor & Mobil Bali Terbaik</p>
             </div>
         </div>
@@ -66,7 +66,7 @@
             <h3 data-i18n="fleet_title" class="text-[10px] font-black text-slate-400 uppercase tracking-widest ml-2">Pilihan Armada Ready</h3>
             
             <div id="statusMessage" class="text-center py-12 bg-white rounded-[30px] border border-dashed border-slate-200 text-xs text-slate-400 font-bold px-4 leading-relaxed">
-                Menyisir garasi Ayu Iras...
+                Menyisir garasi Viki Rent Bike...
             </div>
 
             <!-- Wadah Pengelompokan Tipe Motor Dinamis (Melebar Grid di Desktop) -->
@@ -124,7 +124,7 @@
         </div>
 
         <div class="border-t border-slate-800/80 pt-4 text-[9px] space-y-1.5 font-medium leading-normal">
-            <p>© 2026 <span id="footerTitle">Ayu Iras Rental</span>. <span data-i18n="footer_rights">Hak Cipta Dilindungi.</span></p>
+            <p>© 2026 <span id="footerTitle">Viki Rent Bike Rental</span>. <span data-i18n="footer_rights">Hak Cipta Dilindungi.</span></p>
             <p class="text-slate-500 font-bold uppercase tracking-wider text-[7px]">
                 <!-- 🌟 WWW LINK TER-UPDATE KE: https://www.mrdsolution.my.id -->
                 Powered by <a href="https://www.mrdsolution.my.id" target="_blank" class="text-blue-500 hover:text-white transition-colors">MRD Digital Solution</a> ⚡
@@ -203,7 +203,7 @@
             <!-- Logo dinamis (tersinkronisasi dari database) -->
             <img id="alertLogo" src="https://docs.google.com/uc?export=view&id=13YX47CjL9ztVimpu9673onHUlQIDLwfB" alt="Logo" class="w-16 h-16 object-contain rounded-2xl mx-auto shadow-md border border-slate-100 p-1">
             <div class="space-y-1">
-                <h3 id="alertTitleText" class="font-black text-slate-800 text-xs uppercase tracking-widest">Ayu Iras</h3>
+                <h3 id="alertTitleText" class="font-black text-slate-800 text-xs uppercase tracking-widest">Viki Rent Bike</h3>
                 <p id="alertBodyText" class="text-[11px] text-slate-400 leading-relaxed font-bold px-2"></p>
             </div>
             <button type="button" id="alertCloseBtn" onclick="closeCustomAlert()" class="w-full py-4 bg-blue-700 text-white rounded-2xl font-black text-[10px] uppercase tracking-wider active:scale-95 transition-transform shadow-lg shadow-blue-100">
@@ -254,7 +254,7 @@
                 footer_tos_btn: "📜 Syarat & Ketentuan Sewa",
                 footer_rights: "Hak Cipta Dilindungi.",
                 alert_date: "MOHON MAAF: Silakan tentukan Tanggal Mulai dan Selesai Sewa terlebih dahulu di kolom atas sebelum memesan unit!",
-                success_msg: "SUKSES: Pengajuan sewa berhasil diajukan! Kak Ayu Iras akan segera menghubungi Anda di WhatsApp.",
+                success_msg: "SUKSES: Pengajuan sewa berhasil diajukan! Kak Viki Rent Bike akan segera menghubungi Anda di WhatsApp.",
                 error_msg: "GAGAL: ",
                 conn_error: "Gangguan koneksi sistem!"
             },
@@ -285,7 +285,7 @@
                 footer_tos_btn: "📜 Rental Terms & Conditions",
                 footer_rights: "All Rights Reserved.",
                 alert_date: "SORRY: Please select your Start and End dates in the top section before booking a bike!",
-                success_msg: "SUCCESS: Rental request submitted! Kak Ayu Iras will contact you shortly on WhatsApp.",
+                success_msg: "SUCCESS: Rental request submitted! Kak Viki Rent Bike will contact you shortly on WhatsApp.",
                 error_msg: "FAILED: ",
                 conn_error: "System connection error!"
             }
@@ -493,7 +493,7 @@
                     const floatingWaLink = document.getElementById('floatingWaLink');
                     const floatingWaContainer = document.getElementById('floatingWaContainer');
                     if (floatingWaLink && floatingWaContainer) {
-                        const welcomeText = encodeURIComponent(customWaText || "Hello Ayu Iras Rental, I want to rent a motorbike.");
+                        const welcomeText = encodeURIComponent(customWaText || "Hello Viki Rent Bike Rental, I want to rent a motorbike.");
                         floatingWaLink.href = `https://wa.me/${ownerWhatsAppNumber}?text=${welcomeText}`;
                         floatingWaContainer.classList.remove('hidden'); // <-- 🌟 AKSI UNHIDE DI SINI!
                     }
@@ -762,9 +762,9 @@
                     alert(TRANSLATIONS[currentLang]['success_msg']);
                     closeBookingModal();
                     
-                    // 🌟 2. DOUBLE ACTION JALUR PINTAS: Buka langsung ke nomor WA Kak Ayu Iras (+62 858-7929-3700)
+                    // 🌟 2. DOUBLE ACTION JALUR PINTAS: Buka langsung ke nomor WA Kak Viki Rent Bike (+62 858-7929-3700)
                     const cleanGuestWa = payload.wa.replace(/[^0-9]/g, '');
-                    const structuredText = `Halo Ayu Iras Rental Bali, saya ingin menyewa motor melalui website:\n\n` +
+                    const structuredText = `Halo Viki Rent Bike Rental Bali, saya ingin menyewa motor melalui website:\n\n` +
                                            `👤 *NAMA:* ${payload.name.toUpperCase()}\n` +
                                            `📱 *WA GUEST:* ${cleanGuestWa}\n` +
                                            `🏍️ *UNIT MOTOR:* ${payload.unit_name.toUpperCase()}\n` +
@@ -774,7 +774,7 @@
                                            `💵 *ESTIMASI TOTAL:* Rp ${Number(totalVal).toLocaleString('id-ID')}\n\n` +
                                            `Saya siap mengirimkan dokumen KTP/Passport untuk proses verifikasi. Terima kasih!`;
 
-                    // Buka langsung ke nomor WA Kak Ayu Iras (+62 858-7929-3700)
+                    // Buka langsung ke nomor WA Kak Viki Rent Bike (+62 858-7929-3700)
                     window.open(`https://wa.me/6285879293700?text=${encodeURIComponent(structuredText)}`, '_blank');
                     
                     document.getElementById('bookingForm').reset();

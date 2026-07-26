@@ -45,7 +45,7 @@
             <img id="webLogo" src="https://via.placeholder.com/150?text=VikiRentBike" alt="Logo" class="w-20 h-20 object-contain mx-auto rounded-3xl shadow-lg bg-white p-1">
             <div>
                 <h1 id="webTitle" class="text-2xl font-black uppercase tracking-tight leading-none">VikiRentBike</h1>
-                <p id="webSlogan" data-i18n="slogan" class="text-xs text-blue-200 font-bold uppercase tracking-widest mt-1.5">Sewa Motor & Mobil Bali Terbaik</p>
+                <p id="webSlogan" data-i18n="slogan" class="text-xs text-blue-200 font-bold uppercase tracking-widest mt-1.5">Sewa Motor Lombok Terbaik</p>
             </div>
         </div>
     </header>
@@ -69,7 +69,7 @@
                     </div>
                     <div>
                         <label data-i18n="selesai" class="text-[8px] font-black text-slate-400 uppercase">Selesai Sewa</label>
-                        <input type="datetime-local" id="tgl_kembali" onchange="cariMotor()" class="w-full mt-1 p-3 rounded-2xl bg-slate-50 border border-slate-200 outline-none font-bold text-xs text-slate-700">
+                        <input type="datetime-local" id="tgl_kemLombok" onchange="cariMotor()" class="w-full mt-1 p-3 rounded-2xl bg-slate-50 border border-slate-200 outline-none font-bold text-xs text-slate-700">
                     </div>
                 </div>
                 <div class="text-center pt-1 border-t border-slate-50">
@@ -244,7 +244,7 @@
 
         const TRANSLATIONS = {
             id: {
-                slogan: "Sewa Motor & Mobil Bali Terbaik",
+                slogan: "Sewa Motor Lombok Terbaik",
                 check_title: "Cek Ketersediaan Tanggal 📅",
                 mulai: "Mulai Sewa",
                 selesai: "Selesai Sewa",
@@ -277,7 +277,7 @@
                 no_units: "Maaf, belum ada unit yang tersedia pada rentang tanggal tersebut."
             },
             en: {
-                slogan: "Best Bali Motorbike & Car Rental",
+                slogan: "Best Lombok Motorbike & Car Rental",
                 check_title: "Check Availability by Dates 📅",
                 mulai: "Start Date",
                 selesai: "Return Date",
@@ -319,7 +319,7 @@
         }
 
         const t1 = document.getElementById('tgl_sewa');
-        const t2 = document.getElementById('tgl_kembali');
+        const t2 = document.getElementById('tgl_kemLombok');
         const durasiDisplay = document.getElementById('durasiText');
         const statusMessage = document.getElementById('statusMessage');
         const fleetContainer = document.getElementById('fleetContainer');
@@ -776,7 +776,7 @@
                                            `📱 *WA GUEST:* ${cleanGuestWa}\n` +
                                            `🏍️ *UNIT MOTOR:* ${payload.unit_name.toUpperCase()}\n` +
                                            `📅 *MULAI SEWA:* ${startVal}\n` +
-                                           `🏁 *PENGEMBALIAN:* ${endVal}\n` +
+                                           `🏁 *PENGEMLombokAN:* ${endVal}\n` +
                                            `⏱️ *DURASI:* ${days} Hari\n` +
                                            `💵 *ESTIMASI TOTAL:* Rp ${Number(totalVal).toLocaleString('id-ID')}\n\n` +
                                            `Saya siap mengirimkan dokumen KTP/Passport untuk proses verifikasi. Terima kasih!`;

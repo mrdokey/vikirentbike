@@ -30,8 +30,8 @@
 </head>
 <body class="bg-slate-50 text-slate-800 pb-12">
 
-    <!-- 🌟 FIXED: Menghapus transition-all agar tidak ada flicker/kedipan saat pertama kali muat -->
-    <header id="heroSection" class="relative bg-blue-900 text-white px-6 py-16 rounded-b-[50px] shadow-lg text-center overflow-hidden bg-cover bg-center h-80 flex flex-col justify-center items-center">
+    <!-- 🌟 FIXED: Menambahkan style background-image awal agar header tidak polos saat loading -->
+    <header id="heroSection" style="background-image: url('https://images.unsplash.com/photo-1591154101811-aa97917c34db?q=80&w=1200&auto=format&fit=crop');" class="relative bg-blue-900 text-white px-6 py-16 rounded-b-[50px] shadow-lg text-center overflow-hidden bg-cover bg-center h-80 flex flex-col justify-center items-center">
         <!-- Overlay Gelap -->
         <div class="absolute inset-0 bg-black/50 z-0"></div>
         
@@ -349,12 +349,12 @@
             if (modal) modal.classList.add('hidden');
         }
 
-        // ON-LOAD INITIALIZER
+        // 🌟 FIXED: Mengunci setLanguage agar tidak memicu pencarian ganda saat startup
         window.addEventListener('DOMContentLoaded', () => {
-            setLanguage(currentLang);
+            setLanguage(currentLang, false); // false = jangan trigger pencarian ganda
             fetchWebProfile();
             fetchWebBlogs();
-            cariMotor(); 
+            cariMotor(); // Panggil pencarian hanya 1 kali
         });
 
         // TOGGLE BAHASA
@@ -363,7 +363,8 @@
             setLanguage(nextLang);
         }
 
-        function setLanguage(lang) {
+        // 🌟 FIXED: Menambahkan parameter triggerSearch agar tidak mengeksekusi cariMotor() dua kali saat startup
+        function setLanguage(lang, triggerSearch = true) {
             currentLang = lang;
             
             try {
@@ -385,7 +386,9 @@
             const waInp = document.getElementById('guest_wa');
             if(waInp) waInp.placeholder = lang === 'id' ? '62812xxx' : '62812xxx';
 
-            cariMotor();
+            if (triggerSearch) {
+                cariMotor();
+            }
         }
 
         // FUNGSI SELEKTOR GAMBAR OTOMATIS
